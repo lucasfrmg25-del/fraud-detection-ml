@@ -58,6 +58,30 @@ amostra de 100 transações sintéticas. Os resultados não
 representam um desempenho validado para produção. O limite
 de decisão foi ajustado utilizando o conjunto de teste.
 
+## Dataset | Base de Dados
+
+**Source / Fonte:** [Fraud Detection Dataset](https://huggingface.co/datasets/Jithnuka/fraud-detection-dataset)
+
+- Total transactions / Total de transações: 100
+- Legitimate / Legítimas: 98
+- Fraudulent / Fraudulentas: 2
+- Fraud rate / Taxa de fraude: 2%
+- Data ingestion / Ingestão: Hugging Face API
+
 ## Power BI Dashboard | Dashboard Power BI
+
+## How to Run | Como Executar
+
+### Install dependencies | Instalar dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the model | Executar o modelo
+
+```bash
+python fraud_detection.py
+```
 
 Status: In development | Em desenvolvimento.
