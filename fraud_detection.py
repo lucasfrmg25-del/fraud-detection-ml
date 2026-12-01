@@ -220,5 +220,3 @@ plt.show()
 resultado['predicted_fraud_adjusted'] = y_pred_adjusted
 
 resultado.to_csv('fraud_predictions.csv', index=False)
-
-resultado.to_csv('fraud_predictions.csv', index=False)
